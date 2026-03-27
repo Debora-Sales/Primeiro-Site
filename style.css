@@ -1,0 +1,290 @@
+/* Reset básico para evitar diferenças de margens e paddings padrão do navegador */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo geral do corpo da página */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #fdf3fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Classe container usada para centralizar e limitar a largura do conteúdo */
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho principal */
+.topo-site{
+    background-color: #440234;
+    color: white;
+    padding: 20px 0;
+}
+
+/* Organização interna do cabeçalho */
+.topo-conteudo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Nome da empresa */
+.logo{
+    font-size: 28px;
+}
+
+/* Menu de navegação */
+.menu{
+    display: flex;
+    gap: 20px;
+}
+
+/* Links do menu */
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Efeito ao passar o mouse nos links */
+.menu a:hover{
+    color: #d67fc1;
+    transition: 0.3s;
+}
+
+/* Seção principal da página */
+.hero{
+    padding: 60px 0;
+    background-color: white;
+}
+
+/* Organização do conteúdo da hero */
+.hero-conteudo{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Blocos internos da hero */
+.hero-texto,
+.hero-imagem{
+    flex: 1;
+}
+
+/* Pequeno texto de destaque acima do título */
+.rotulo{
+    color: #440234;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* Título principal da hero */
+.hero-texto h2{
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #200118;
+}
+
+/* Texto descritivo da hero */
+.descricao{
+    margin-bottom: 25px;
+    color: #444;
+}
+
+
+/* Área que organiza os botões */
+.acoes-hero{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Estilo base dos botões */
+.botao{
+    display: inline-block;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Botão principal */
+.botao-principal{
+    background-color: #912e79;
+    color: white;
+}
+
+/* Efeito hover do botão principal */
+.botao-principal:hover{
+    background-color: #d67fc1;
+}
+
+/* Botão secundário */
+.botao-secundario{
+    background-color: #fdf3fb;
+    color: #0f172a;
+}
+
+/* Efeito hover do botão secundário */
+.botao-secundario:hover{
+    background-color: #d67fc1;
+}
+
+/* Imagem principal */
+.hero-imagem img{
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Estilo base para as seções */
+section{
+    padding: 60px 0;
+}
+
+/* Títulos principais das seções */
+.titulo-secao{
+    font-size: 30px;
+    color: #200118;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Subtítulo de seção */
+.subtitulo-secao{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #555;
+}
+ 
+
+/* Seção sobre */
+.informacao{
+    background-color: #fdf3fb;
+}
+
+/* Bloco interno da seção sobre */
+.bloco-informacao{
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Texto da seção sobre */
+.informacao-texto{
+    flex: 2;
+}
+
+/* Espaço entre os parágrafos do bloco sobre */
+.informacao-texto p{
+    margin-bottom: 16px;
+}
+
+/* Caixa de destaque da seção sobre */
+.informacao-destaque{
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-left: 6px solid #912e79;
+    border-radius: 10px;
+}
+
+/* Título da caixa de destaque */
+.sobre-destaque h3{
+    margin-bottom: 10px;
+    color: #200118;
+}
+
+/* Seção de serviços */
+.servicos{
+    background-color: white;
+}
+
+/* Área dos cards */
+.grade-cards{
+    display: flex;
+    gap: 20px;
+}
+
+/* Card individual */
+.card-servico{
+    flex: 1;
+    background-color: #fffdff;
+    border: 1px solid #ffceff;
+    padding: 25px;
+    border-radius: 12px;
+}
+/* Título do card */
+.card-servico h3{
+    margin-bottom: 12px;
+    color: #d467bb;
+}
+
+/* Hover dos cards */
+.card-servico:hover{
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+/* Seção diferenciais */
+.diferenciais{
+    background-color: #fdf3fb;
+}
+
+/* Grade dos diferenciais */
+.lista-diferenciais{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+/* Cada item ocupa espaço semelhante */
+.item-diferencial{
+    background-color: white;
+    border: 1px solid #ffceff;
+    border-radius: 10px;
+    padding: 20px;
+    width: calc(50% - 10px);
+}
+
+/* Título do diferencial */
+.item-diferencial h3{
+    margin-bottom: 10px;
+    color: #200118;
+}
+
+/* Seção final */
+.chamada-final{
+    background-color: #200118;
+    color: white;
+    text-align: center;
+}
+
+/* Conteúdo da chamada final */
+.chamada-conteudo h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Parágrafo da chamada final */
+.chamada-conteudo p{
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+}
+
+/* Rodapé */
+.rodape{
+    background-color: #200118;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
